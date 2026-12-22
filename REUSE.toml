@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Neuromorphic-Radar-for-Stealth-Aircraft-Detection"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Neuromorphic-Radar-for-Stealth-Aircraft-Detection)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Neuromorphic-Radar-for-Stealth-Aircraft-Detection"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
